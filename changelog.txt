@@ -1,5 +1,8 @@
 == Changelog ==
 
+= Unreleased
+* APEX-7921 (from upstream bppub/magento-v2-bread): fix PHP 8.4 implicit nullable parameter deprecations
+
 = 2.4.6
 * ASI-3653: Remove classic settings
 * ASI-4857: Updates for RBC initialization
