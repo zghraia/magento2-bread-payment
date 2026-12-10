@@ -1,7 +1,10 @@
 == Changelog ==
 
-= Unreleased
+= 2.4.6-p1
 * APEX-7921 (from upstream bppub/magento-v2-bread): fix PHP 8.4 implicit nullable parameter deprecations
+* bppub/magento-v2-bread#297 (by Łukasz Bajsarowicz): add GitHub Actions compatibility checks (Composer validation, PHP lint, PHPCS, di:compile, static content deploy, unit tests, PHPStan) for supported Magento and PHP versions
+* bppub/magento-v2-bread#297: fix exception handling in admin credential validation, payment method title, unknown checkout source, cURL error handling and payment method return values
+* bppub/magento-v2-bread#297: replace deprecated model load()/save() calls with resource models
 
 = 2.4.6
 * ASI-3653: Remove classic settings
